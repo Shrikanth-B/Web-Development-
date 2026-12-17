@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM with Chai aur code</title>
+</head>
+<body style="background-color:black; color:white">
+</body>
+<script>
+    const div=document.createElement('div')
+    div.id="1234"
+    console.log(div)
+    div.className="main"
+    div.style.color="pink"
+    div.style.backgroundColor="white"
+    div.setAttribute("title","generated Dom")
+    div.style.padding="125px"
+    // div.innerText="Chai aur code"
+    const addText=document.createTextNode("Chai aur code");
+    div.appendChild(addText)
+    document.body.appendChild(div)
+</script>
+</html>
